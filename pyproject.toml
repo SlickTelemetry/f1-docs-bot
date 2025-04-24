@@ -1,0 +1,19 @@
+[project]
+name = "f1-docs-bot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = "==3.13.3"
+dependencies = [
+    "llama-index>=0.12.33",
+    "nltk>=3.9.1",
+    "openai>=1.76.0",
+    "pypdf>=5.4.0",
+    "python-dotenv>=1.1.0",
+    "streamlit>=1.44.1",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.11.6",
+]
